@@ -1,0 +1,122 @@
+.howitworks-section {
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.glow-wrapper {
+    position: relative;
+    width: 81px;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .gradient-glow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 162px;
+    height: 480px;
+    opacity: 1;
+    background: linear-gradient(191.45deg, #00b3ff 8.36%, #a200ff 92.18%);
+    filter: blur(200px);
+    border-radius: 16px;
+    z-index: 0;
+  }
+  
+  .glow-text {
+    width: 675px;
+    position: absolute;
+    z-index: 1;
+    color: #333333;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+  }  
+
+.how-it-works-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #000000;
+    background: transparent;
+  }
+  
+  .how-it-works-subtitle {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+.howitworks-heading {
+    /* width: 162px;
+    height: 480px; */
+    /* opacity: 0.4; */
+    background: linear-gradient(191.45deg, #17B5F9 8.36%, #A617F9 92.18%);
+    filter: blur(200px);
+    border-radius: 50%; /* optional if you're matching the ellipse shape */
+}
+
+.howitworks-cards {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.howitworks-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 28px 28px 28px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 3px solid transparent;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.howitworks-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.13);
+}
+
+.howitworks-card.upload {
+  background: linear-gradient(135deg, #f8fafc 60%, #a1c4fd 100%);
+  border-image: linear-gradient(135deg, #a1c4fd, #c2e9fb) 1;
+}
+.howitworks-card.refine {
+  background: linear-gradient(135deg, #f8fafc 60%, #fbc2eb 100%);
+  border-image: linear-gradient(135deg, #fbc2eb, #a6c1ee) 1;
+}
+.howitworks-card.headshot {
+  background: linear-gradient(135deg, #f8fafc 60%, #fad0c4 100%);
+  border-image: linear-gradient(135deg, #fad0c4, #ffd1ff) 1;
+}
+
+.howitworks-icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 18px;
+}
+
+.howitworks-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+  text-align: center;
+}
+
+.howitworks-card p {
+  font-size: 1rem;
+  color: #555;
+  text-align: center;
+  margin: 0;
+} 
