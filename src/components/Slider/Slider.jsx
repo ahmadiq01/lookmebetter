@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
-import frame1 from '../assets/Frame 1321314283.svg';
-import frame2 from '../assets/Frame 1321314285.svg';
-import frame3 from '../assets/Frame 1321314286.svg';
+import frame1 from '../../assets/Frame 1321314283.svg';
+import frame2 from '../../assets/Frame 1321314285.svg';
+import frame3 from '../../assets/Frame 1321314286.svg';
 import './Slider.css';
 
 const images = [frame1, frame3, frame2];

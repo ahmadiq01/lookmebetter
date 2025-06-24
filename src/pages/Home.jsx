@@ -1,7 +1,9 @@
 import Navbar from '../components/Navbar/Navbar.jsx';
 import Footer from '../components/Footer/Footer.jsx';
-import Slider from '../components/Slider.jsx';
+import Slider from '../components/Slider/Slider.jsx';
 import HowItWorks from '../components/HowItWorks/HowItWorks.jsx';
+import HeadShotCategories from '../components/HeadShotCategories/HeadShotCategories.jsx'
+import ChoosePackage from '../components/ChoosePackage/ChoosePackage.jsx'
 
 function Home() {
 
@@ -9,11 +11,9 @@ function Home() {
     <div>
       <Navbar />
       <Slider />
-      {/* <div className="page-content">
-        <h1>Landing Page</h1>
-        <p>Welcome to the landing page!</p>
-      </div> */}
       <HowItWorks/>
+      <HeadShotCategories />
+      <ChoosePackage />
       <Footer />
     </div>
   );

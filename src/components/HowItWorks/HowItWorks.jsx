@@ -1,8 +1,8 @@
 import React from 'react';
 import './HowItWorks.css';
-import UploadIcon from '../../assets/Frame 1321314283.svg';
-import RefineIcon from '../../assets/Frame 1321314285.svg';
-import HeadshotIcon from '../../assets/Frame 1321314286.svg';
+import UploadIcon from '../../assets/Frame 1321314288.svg';
+import RefineIcon from '../../assets/Frame 1321314288 (1).svg';
+import HeadshotIcon from '../../assets/Frame 1321314288 (2).svg';
 
 const steps = [
   {
@@ -27,20 +27,14 @@ const steps = [
 
 const HowItWorks = () => (
   <section className="howitworks-section">
-    <div class="glow-wrapper">
-        <div class="gradient-glow"></div>
-        <div class="glow-text">
+    <div className="glow-wrapper">
+        <div className="gradient-glow"></div>
+        <div className="glow-text">
             <h2>How It Works</h2>
             <p>
                 Generate your professional AI headshot in 3 simple steps – select your package, upload your photo, and have it refined by experts.
             </p>
         </div>
-    </div>
-    <div className="howitworks-heading">
-        {/* <h2 className="how-it-works-title">How It Works</h2>
-        <p className='how-it-works-subtitle'>
-            Generate your professional AI headshot in 3 simple steps – select your package, upload your photo, and have it refined by experts.
-        </p> */}
     </div>
     <div className="howitworks-cards">
       {steps.map((step, idx) => (

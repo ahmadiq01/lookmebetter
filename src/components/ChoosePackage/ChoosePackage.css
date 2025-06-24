@@ -1,0 +1,39 @@
+.choosepackage-section {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  
+  .glow-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .gradient-glow {
+    position: absolute;
+    top: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 480px;
+    height: 162px;
+    opacity: 0.3;
+    background: linear-gradient(90deg, #00b3ff 8.36%, #a200ff 92.18%);
+    filter: blur(50px);
+    border-radius: 16px;
+    z-index: 0;
+  }
+  
+  .glow-text {
+    width: 675px;
+    position: relative;
+    z-index: 1;
+    color: #333333;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+  }
