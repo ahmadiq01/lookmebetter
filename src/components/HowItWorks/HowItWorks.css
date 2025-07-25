@@ -6,7 +6,7 @@
 }
 
 .glow-wrapper {
-    position: relative;
+position: relative;
 width: 81px;
 height: 240px;
 display: flex;
@@ -34,7 +34,7 @@ z-index: 1;
 color: #333333;
 font-size: 20px;
 font-weight: 600;
-    text-align: center;
+text-align: center;
 }
 
 .howitworks-cards {
@@ -42,6 +42,7 @@ font-weight: 600;
   gap: 32px;
   justify-content: center;
   flex-wrap: wrap;
+  width: 100%;
 }
 
 .howitworks-card {

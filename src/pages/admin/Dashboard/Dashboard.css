@@ -1,0 +1,128 @@
+.admin-dashboard-root {
+  display: flex;
+  min-height: 100vh;
+  background: #f6f8fa;
+}
+
+.admin-sidebar {
+  width: 220px;
+  background: #002333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 32px;
+  min-height: 100vh;
+}
+.admin-main {
+  flex: 1;
+  background: #f6f8fa;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eaf6ff;
+  padding: 0 32px;
+  height: 72px;
+  border-bottom: 1px solid #e5e5e5;
+}
+.admin-lang-select {
+  background: #fff;
+  border-radius: 18px;
+  padding: 4px 16px;
+  font-size: 1rem;
+  color: #222;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #e5e5e5;
+}
+.admin-dashboard-content {
+  padding: 32px 32px 0 32px;
+  background-color: #F7F7F8;
+  display: flex;
+  flex-direction: column;
+}
+.admin-dashboard-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 18px;
+}
+.admin-dashboard-table-viewall {
+  color: #12b8ff;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.admin-dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+.admin-dashboard-table tr:nth-child(even) {
+  background-color: #EEF0F1;
+}
+.admin-dashboard-table th,
+.admin-dashboard-table td {
+  padding: 12px 10px;
+  text-align: left;
+  font-size: 1.05rem;
+}
+.admin-dashboard-table th {
+  color: #212529;
+  font-weight: 600;
+  background: #fff;
+  border-top: 1px solid #B4B4B4;
+  border-bottom: 1px solid #B4B4B4;
+}
+.admin-dashboard-table td {
+  color: #222;
+  font-weight: 500;
+  border-bottom: 1px solid #f0f0f0;
+}
+.td-action{
+  text-align: center;
+}
+.admin-table-action {
+  font-size: 1.5rem;
+  color: #888;
+  cursor: pointer;
+  align-items: center;
+  user-select: none;
+}
+
+.admin-dashboard-card-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.admin-dashboard-card-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+/* --- Responsive --- */
+@media (max-width: 700px) {
+  .admin-dashboard-content {
+    padding: 12px 2vw 0 2vw;
+    gap: 18px;
+  }
+  .admin-header {
+    padding: 0 8px;
+    height: 56px;
+  }
+  .admin-header-title {
+    font-size: 1.1rem;
+  }
+} 

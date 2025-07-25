@@ -1,0 +1,19 @@
+.choose-packages-section {
+    background: transparent;
+    display: flex;
+    margin: 32px 70px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header-row{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-row h1{
+    color: linear-gradient(90.46deg, #17B5F9 -75.96%, #333333 100%);
+    margin: 20px 20px 20px 20px;
+}

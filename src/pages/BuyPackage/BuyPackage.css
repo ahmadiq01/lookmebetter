@@ -1,0 +1,287 @@
+.buy-package-bg {
+  background: transparent;
+  display: flex;
+  margin: 32px 70px;
+  flex-direction: column;
+  align-items: center;
+}
+.header-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-row h1 {
+  color: linear-gradient(90.46deg, #17b5f9 -75.96%, #333333 100%);
+  margin: 20px 20px 20px 20px;
+}
+.invoice{
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+}
+.buy-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 18px;
+  text-align: left;
+  width: 100%;
+}
+.buy-card {
+  background: #ffffff00;
+  border: 1px solid #00000026;
+  border-radius: 18px;
+  padding: 24px;
+  margin: 24px;
+  display: flex;
+  flex-direction: column;
+}
+.buy-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 18px;
+}
+.buy-details-title {
+  font-size: 1.18rem;
+  font-weight: 600;
+  color: #222;
+  margin-left: 24px;
+}
+.buy-details-date {
+  font-size: 1.01rem;
+  color: #888;
+  text-align: right;
+}
+.buy-details-date span {
+  color: #222;
+  font-weight: 600;
+  font-size: 1.08rem;
+}
+.buy-details-amount {
+  font-size: 1.13rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 6px;
+}
+.buy-details-amount span {
+  color: #222;
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-left: 8px;
+}
+.buy-details-desc {
+  font-size: 1.01rem;
+  color: #888;
+  margin-bottom: 16px;
+}
+.buy-details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 18px;
+}
+.buy-details-table th,
+.buy-details-table td {
+  padding: 10px 8px;
+  text-align: left;
+  font-size: 1.05rem;
+}
+.buy-details-table th {
+  color: #000;
+  font-weight: 600;
+  background: #F8F8F8;
+  border-bottom: 1px solid #f0f0f0;
+}
+.buy-details-table td {
+  color: #222;
+  font-weight: 500;
+  border-bottom: 1px solid #f6f6f6;
+}
+.buy-details-summary {
+  margin-top: 10px;
+  font-size: 1.05rem;
+  color: #888;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-end;
+}
+.buy-details-summary div {
+  display: flex;
+  justify-content: space-between;
+  width: 220px;
+}
+.buy-details-total {
+  color: #222;
+  font-weight: 700;
+  font-size: 1.13rem;
+}
+.buy-method-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.buy-method-title {
+  font-size: 1.13rem;
+  font-weight: 600;
+  color: #222;
+}
+.buy-add-method {
+  background: #fff;
+  border: 1.5px solid #12b8ff;
+  color: #12b8ff;
+  border-radius: 18px;
+  padding: 7px 18px;
+  font-size: 1.01rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.18s,
+    color 0.18s;
+}
+.buy-add-method:hover {
+  background: #eaf6ff;
+}
+.buy-method-desc {
+  font-size: 1.01rem;
+  color: #888;
+  margin-bottom: 14px;
+}
+.buy-method-option {
+  display: flex;
+  align-items: flex-start;
+  background: #f8f8f8;
+  border: none;
+  border-radius: 14px;
+  padding: 18px 24px;
+  margin-bottom: 0;
+  gap: 18px;
+  position: relative;
+  min-height: 64px;
+}
+.buy-method-option.selected {
+  border: 1px solid #FF9B44;
+  background: #FF9B440A;
+}
+.buy-method-left {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  margin-right: 12px;
+}
+.buy-method-option input[type='radio'] {
+  accent-color: #12b8ff;
+  width: 22px;
+  height: 22px;
+  margin-top: 2px;
+}
+.buy-method-card-icon {
+  width: 48px;
+  height: 32px;
+  background: url('https://img.icons8.com/color/48/mastercard-logo.png') no-repeat center/contain;
+  display: inline-block;
+  margin-top: 0;
+}
+.buy-method-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 1.18rem;
+  color: #222;
+  font-weight: 600;
+  margin-top: 0;
+}
+.buy-method-card-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #222;
+}
+.buy-method-card-expiry {
+  font-size: 1.01rem;
+  color: #222;
+  font-weight: 400;
+}
+.buy-method-card-default {
+  background: #e6f9f0;
+  color: #1db954;
+  border-radius: 8px;
+  font-size: 1.01rem;
+  font-weight: 600;
+  padding: 4px 16px;
+  width: max-content;
+  margin-top: 8px;
+  display: inline-block;
+}
+.buy-method-card-menu {
+  background: none;
+  border: none;
+  color: #222;
+  font-size: 2rem;
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.buy-card-container {
+  position: relative;
+}
+
+.buy-package-btn-row {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  width: 100%;
+  position: static;
+  bottom: 32px;
+  right: 32px;
+  pointer-events: none; /* so only the button is clickable */
+}
+
+.buy-package-btn {
+  pointer-events: auto;
+  background: #fff;
+  color: #1db954;
+  border: 2px solid #1db954;
+  border-radius: 24px;
+  font-size: 1.13rem;
+  margin-right: 24px;
+  font-weight: 600;
+  padding: 12px 36px;
+  box-shadow: 0 2px 8px rgba(29, 185, 84, 0.08);
+  transition: background 0.18s, color 0.18s, border 0.18s;
+  cursor: pointer;
+  width: auto;
+  min-width: 160px;
+}
+
+.buy-package-btn:hover {
+  background: #1db954;
+  color: #fff;
+  border: 2px solid #1db954;
+}
+@media (max-width: 700px) {
+  .buy-card {
+    padding: 18px 4vw 14px 4vw;
+    max-width: 98vw;
+  }
+  .buy-logo {
+    width: 120px;
+  }
+  .buy-back-btn {
+    margin-left: 0;
+    align-self: flex-start;
+  }
+  .buy-title {
+    max-width: 98vw;
+  }
+  .buy-package-btn {
+    max-width: 98vw;
+  }
+}

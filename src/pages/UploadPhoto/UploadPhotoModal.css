@@ -1,0 +1,281 @@
+/* Modal overlay */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 1000;
+  background: rgba(30, 34, 44, 0.45);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.modal-content {
+  background: #fff;
+  display: flex;
+  flex-direction: row !important;
+  max-width: 900px;
+  width: 90vw;
+  min-height: 0;
+  max-height: 96vh;
+  border-radius: 25px !important;
+  overflow-y: auto;
+  position: relative;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.modal-left {
+  background: #f6fbff;
+  flex: 1 1 50%;
+  width: 50%;
+  min-width: 0;
+  border-right: 1.5px solid #e3eaf2;
+  padding: 32px 32px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.modal-logo {
+  width: 120px;
+  margin-bottom: 18px;
+  margin-top: 2px;
+}
+
+.modal-left h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #222;
+  letter-spacing: -0.5px;
+}
+
+.modal-blue { color: #1d9bf0; }
+
+.modal-sample-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 14px;
+  width: 100%;
+  align-self: center;
+}
+
+.modal-sample-img {
+  width: 100%;
+  height: 100%;
+  background: #e0e7ef;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.modal-sample-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.modal-testimonial {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+  margin-bottom: 10px;
+}
+
+.modal-testimonial-avatar {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  flex-direction: row;
+  border-radius: 50%;
+  background: #bbb;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.modal-testimonial-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.modal-testimonial-name {
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 2px;
+}
+
+.modal-testimonial-text {
+  font-size: 0.97rem;
+  color: #444;
+  margin-bottom: 2px;
+}
+
+.modal-testimonial-link {
+  color: #1d9bf0;
+  font-size: 0.97rem;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 4px;
+  display: inline-block;
+}
+
+.modal-right {
+  background: #fff;
+  flex: 1 1 50%;
+  width: 50%;
+  min-width: 0;
+  padding: 32px 32px 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  box-sizing: border-box;
+  justify-content: center;
+}
+
+.modal-right h3 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+  color: #222;
+  letter-spacing: -0.5px;
+}
+
+.modal-social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 0 14px 0;
+  justify-content: center;
+  margin-bottom: 14px;
+  cursor: pointer;
+  background: #f5f6fa;
+  color: #222;
+  box-shadow: none;
+  width: 100%;
+  text-align: left;
+  transition: background 0.18s;
+}
+.modal-google { background: #fff; border: 1px solid #e0e0e0; }
+.modal-google:hover { background: #357ae8; }
+.modal-facebook { background: #fff; border: 1px solid #e0e0e0; }
+.modal-facebook:hover { background: #357ae8; }
+.modal-apple { background: #fff; border: 1px solid #e0e0e0; }
+.modal-apple:hover { background: #357ae8; }
+.modal-google-icon {
+  width: 22px; height: 22px; background: url('https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg') no-repeat center/contain;
+  display: inline-block;
+}
+.modal-facebook-icon {
+  width: 22px; height: 22px; background: url('https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png') no-repeat center/contain;
+  display: inline-block;
+}
+.modal-apple-icon {
+  width: 22px; height: 22px; background: url('https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg') no-repeat center/contain;
+  display: inline-block;
+}
+
+.modal-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 18px 0 18px 0;
+  color: #b0b0b0;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+.modal-divider::before, .modal-divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #e3eaf2;
+  margin: 0 10px;
+}
+
+.modal-email-input {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 14px 12px;
+  font-size: 1.08rem;
+  margin-bottom: 12px;
+  outline: none;
+  transition: border 0.18s;
+  width: 100%;
+  box-sizing: border-box;
+}
+.modal-email-input:focus {
+  border: 1.5px solid #1d9bf0;
+}
+
+.modal-email-btn {
+  background: #e5e5e5;
+  color: #888;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  cursor: not-allowed;
+  width: 100%;
+}
+
+.modal-terms {
+  font-size: 0.93rem;
+  color: #888;
+  margin-top: 10px;
+  text-align: start;
+}
+.modal-terms a {
+  color: #1d9bf0;
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .modal-content {
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    max-width: 100vw;
+    max-height: 98vh;
+    border-radius: 0;
+  }
+  .modal-left, .modal-right {
+    width: 100%;
+    min-width: 0;
+    padding: 20px 8px 14px 8px;
+    box-sizing: border-box;
+  }
+  .modal-left {
+    align-items: center;
+    text-align: center;
+    border-right: none;
+    border-bottom: 1.5px solid #e3eaf2;
+  }
+  .modal-sample-grid {
+    max-width: 100%;
+    gap: 8px;
+  }
+  .modal-sample-img {
+    width: 64px;
+    height: 64px;
+  }
+  .modal-testimonial-avatar {
+    width: 28px;
+    height: 28px;
+  }
+} 

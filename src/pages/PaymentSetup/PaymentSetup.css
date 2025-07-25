@@ -1,0 +1,169 @@
+.payment-setup-bg {
+  background: transparent;
+  display: flex;
+  margin: 32px 70px;
+  flex-direction: column;
+  align-items: center;
+}
+.header-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-row h1 {
+  color: linear-gradient(90.46deg, #17b5f9 -75.96%, #333333 100%);
+  margin: 20px 20px 20px 20px;
+}
+.payment-setup-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  padding: 44px 38px 38px 38px;
+  max-width: 480px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.payment-setup-icon {
+  font-size: 48px;
+  margin-bottom: 18px;
+  color: #17B5F9;
+}
+.payment-setup-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+  text-align: center;
+}
+.payment-setup-desc {
+  font-size: 1.05rem;
+  color: #888;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.payment-setup-secure {
+  background: #e6f9f0;
+  color: #1db954;
+  border-radius: 16px;
+  font-size: 1.01rem;
+  font-weight: 600;
+  padding: 6px 18px;
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card-element-container {
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: white;
+  transition: border-color 0.15s ease;
+}
+
+.card-element-container:hover {
+  border-color: #bfdbfe;
+}
+
+
+.payment-secure-icon {
+  font-size: 14px;
+  display: inline-block;
+}
+.payment-setup-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.payment-setup-form label {
+  font-size: 1.05rem;
+  color: #222;
+  font-weight: 500;
+  margin-bottom: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.payment-card-icon {
+  width: 32px;
+  height: 22px;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.payment-card-icon.visa {
+  background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCA0OCAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iIzFBMjM0NyIvPgo8cGF0aCBkPSJNMTggMTZIMzBWMjBIMThWMTZaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMjQgMTJIMzBWMjBIMjRWMTJaIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMzAgMTJIMzZWMjBIMzBWMTJaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K') no-repeat center/contain;
+}
+
+.payment-card-icon.mastercard {
+  background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCA0OCAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMTYiIGN5PSIxNiIgcj0iMTIiIGZpbGw9IiNGRjU4MDAiLz4KPGNpcmNsZSBjeD0iMzIiIGN5PSIxNiIgcj0iMTIiIGZpbGw9IiNGRjAwMDAiLz4KPHBhdGggZD0iTTI0IDRDMzUuMDQ2IDQgNDQgMTIuOTU0IDQ0IDI0QzQ0IDM1LjA0NiAzNS4wNDYgNDQgMjQgNDRDMTIuOTU0IDQ0IDQgMzUuMDQ2IDQgMjRDNCAxMi45NTQgMTIuOTU0IDQgMjQgNFoiIGZpbGw9IiNGRjU4MDAiIGZpbGwtb3BhY2l0eT0iMC4zIi8+Cjwvc3ZnPgo=') no-repeat center/contain;
+}
+
+.payment-card-icon.amex {
+  background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCA0OCAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iIzAwNzJGRiIvPgo8cGF0aCBkPSJNMTIgOEgxNlYyNEgxMlY4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTIwIDhIMjRWMjBIMjBWOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0yOCA4SDMyVjIwSDI4VjhWIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMzYgOEg0MFYyMEgzNlY4WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==') no-repeat center/contain;
+}
+
+.payment-card-icon.discover {
+  background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCA0OCAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iI0ZGNzAwMCIvPgo8cGF0aCBkPSJNMjQgOEg0MFYyNEgyNFY4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTI0IDEySDM2VjIwSDI0VjEyWiIgZmlsbD0iI0ZGNzAwMCIvPgo8L3N2Zz4K') no-repeat center/contain;
+}
+
+.payment-card-icon.jcb {
+  background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCA0OCAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iIzAwNzJGRiIvPgo8cGF0aCBkPSJNMTIgOEgxNlYyNEgxMlY4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTIwIDhIMjRWMjBIMjBWOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0yOCA4SDMyVjIwSDI4VjhWIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMzYgOEg0MFYyMEgzNlY4WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==') no-repeat center/contain;
+}
+
+.payment-card-icon.diners {
+  background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCA0OCAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMyIiByeD0iNCIgZmlsbD0iIzAwMDAwMCIvPgo8cGF0aCBkPSJNMTIgOEgxNlYyNEgxMlY4WiIgZmlsbD0id2hpdGUiLz4KPHBhdGggZD0iTTIwIDhIMjRWMjBIMjBWOFoiIGZpbGw9IndoaXRlIi8+CjxwYXRoIGQ9Ik0yOCA4SDMyVjIwSDI4VjhWIiBmaWxsPSJ3aGl0ZSIvPgo8cGF0aCBkPSJNMzYgOEg0MFYyMEgzNlY4WiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==') no-repeat center/contain;
+}
+
+
+.payment-setup-form input[type='text'] {
+  background: #fff;
+  border: 1px solid #e3eaf2;
+  border-radius: 10px;
+  height: 48px;
+  font-size: 1.13rem;
+  padding: 0 14px;
+  margin-top: 2px;
+}
+.payment-setup-row {
+  display: flex;
+  gap: 16px;
+}
+.payment-setup-row label {
+  flex: 1;
+}
+.payment-setup-btn {
+  /* background: #12b8ff;
+  color: #fff;
+  border: none; */
+  border-radius: 24px;
+  /* font-size: 1.13rem;
+  font-weight: 600;
+  padding: 16px 0;
+  margin-top: 18px; */
+  width: 100%;
+  padding: 20px 0px;
+  /* cursor: pointer;
+  box-shadow: 0 2px 8px rgba(18, 184, 255, 0.08);
+  transition: background 0.18s; */
+}
+.payment-setup-btn:hover {
+  background: #0ea6e6;
+}
+@media (max-width: 600px) {
+  .payment-setup-card {
+    padding: 22px 6vw 22px 6vw;
+    max-width: 98vw;
+  }
+  .payment-logo {
+    width: 120px;
+  }
+  .payment-back-btn {
+    margin-left: 0;
+    align-self: flex-start;
+  }
+}

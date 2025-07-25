@@ -1,0 +1,151 @@
+.choose-gender-section {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.glow-wrapper {
+position: relative;
+width: 100%;
+height: 240px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.gradient-glow {
+position: absolute;
+top: 35;
+left: -200;
+width: 480px;
+height: 162px;
+opacity: 30%;
+background: linear-gradient(90deg, #00b3ff 8.36%, #a200ff 92.18%);
+filter: blur(50px);
+border-radius: 16px;
+z-index: 0;
+}
+
+.glow-text {
+width: 100%;
+position: absolute;
+z-index: 1;
+color: #333333;
+font-size: 20px;
+font-weight: 600;
+text-align: center;
+}
+
+.header-row{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-row h1{
+  color: linear-gradient(90.46deg, #17B5F9 -75.96%, #333333 100%);
+  margin: 20px 20px 20px 20px;
+}
+
+.choose-gender-cards {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.choose-gender-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 28px 28px 28px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.choose-gender-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.13);
+}
+
+.choose-gender-cards-radio{
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  z-index: 2;
+  accent-color: #333;
+  width: 20px;
+  height: 20px;
+}
+
+.continue-choose-gender{
+  margin-top: 40px;
+  padding: 16px 64px;
+  border-radius: 50px;
+  border: none;
+  background: #e0e0e0;
+  color: #555;
+  font-size: 1.2rem;
+  font-weight: 600;
+  opacity: 0.5;
+  cursor: not-allowed;
+  transition: opacity 0.2s;
+}
+
+.continue-choose-gender.enabled {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.continue-choose-gender.enabled:hover {
+  background: #00b3ff;
+}
+.choose-gender-card.female {
+  background: linear-gradient(12deg, #eeeeee 20%, #FA12E3 400%);
+  border: 1px solid #FA12E3;
+  cursor: pointer;
+  position: relative;
+}
+.choose-gender-card.male {
+  background: linear-gradient(12deg, #eeeeee 20%, #1D7DFF 400%);
+  border: 1px solid #1D7DFF;
+  cursor: pointer;
+  position: relative;
+}
+.choose-gender-card.nonbinary {
+    background: linear-gradient(12deg, #eeeeee 20%, #0C8911 400%);
+    border: 1px solid #0C8911;
+    cursor: pointer;
+    position: relative;
+}
+
+.choose-gender-icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 18px;
+}
+
+.choose-gender-card h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+    .choose-gender-cards {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+  
+    .choose-gender-card {
+      flex: 1;
+      max-width: 32%;
+    }
+  }

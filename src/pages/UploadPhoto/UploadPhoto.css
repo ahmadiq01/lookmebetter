@@ -1,0 +1,342 @@
+/* UploadPhoto.css */
+.upload-photo-section {
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.glow-wrapper {
+  position: relative;
+  width: 100%;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gradient-glow {
+    position: absolute;
+    top: 35;
+    left: -200;
+    width: 480px;
+    height: 162px;
+    opacity: 30%;
+    background: linear-gradient(90deg, #00b3ff 8.36%, #a200ff 92.18%);
+    filter: blur(50px);
+    border-radius: 16px;
+    z-index: 0;
+}
+
+.glow-text {
+    width: 100%;
+    position: absolute;
+    z-index: 1;
+    color: #333333;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.header-row h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.upload-photo-content {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.photo-guidelines {
+  background-color: #EBF4FF;
+  display: flex;
+  height: max-content;
+  border-radius: 24px;
+  flex-direction: column;
+  gap: 24px;
+  flex: 1;
+}
+
+.photo-guideline-block {
+  background: #ffffff00;
+  border-radius: 18px;
+  padding: 18px 18px 10px 18px;
+  box-shadow: 0 2px 12px 0 rgba(80, 80, 180, 0.04);
+}
+
+.guideline-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+.guideline-title.success {
+  color: #1db954;
+}
+.guideline-title.error {
+  color: #e74c3c;
+}
+
+/* --- Requirements/Restrictions Card Grid --- */
+.guideline-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.guideline-card {
+  position: relative;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0;
+  width: 100%;
+  min-width: 0;
+  cursor: default;
+}
+
+.guideline-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 16px;
+  margin: 0;
+  background: #f7f7f7;
+}
+
+.guideline-card span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0;
+  padding: 16px 0 10px 16px;
+  background: linear-gradient(0deg, rgba(0,0,0,0.55) 60%, rgba(0,0,0,0.0) 100%);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  z-index: 2;
+  border-radius: 0 0 16px 16px;
+  text-align: left;
+}
+
+/* --- Responsive --- */
+@media (max-width: 1200px) {
+  .guideline-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 900px) {
+  .guideline-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .guideline-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .guideline-card span {
+    font-size: 1rem;
+    padding: 10px 0 6px 10px;
+  }
+}
+
+.upload-area-block {
+  background: #ffffff00;
+  border-radius: 18px;
+  padding: 24px 32px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 12px 0 rgba(80, 80, 180, 0.04);
+}
+.upload-area-header {
+  margin-bottom: 18px;
+  text-align: left;
+  width: 100%;
+}
+.upload-area-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.upload-area-desc {
+  font-size: 1rem;
+  color: #444;
+  margin-top: 4px;
+}
+.upload-drop-area {
+  border: 2px dashed #b3b3e6;
+  border-radius: 16px;
+  background: #fff;
+  padding: 32px 16px;
+  text-align: center;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+}
+.upload-photo-btn {
+  background: #1db4ff;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 10px;
+  display: inline-block;
+  transition: background 0.2s;
+}
+.upload-photo-btn:hover {
+  background: #1593cc;
+}
+.upload-photo-or {
+  color: #888;
+  margin: 6px 0 2px 0;
+  font-size: 0.98rem;
+}
+.upload-photo-drag {
+  color: #1db4ff;
+  font-weight: 500;
+}
+.upload-photo-types {
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+.uploaded-files-list {
+  margin-top: 10px;
+  width: 100%;
+  text-align: left;
+}
+.uploaded-file-item {
+  background: #eaf6ff;
+  border-radius: 8px;
+  padding: 6px 12px;
+  margin-bottom: 4px;
+  font-size: 0.98rem;
+  color: #222;
+}
+
+/* Uploaded preview grid for uploaded images */
+.uploaded-preview-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  min-height: 120px;
+}
+.uploaded-preview-item {
+  flex: 0 1 180px;
+  max-width: 180px;
+  aspect-ratio: 1/1;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f7f7f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  position: relative;
+}
+.uploaded-preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.uploaded-preview-item::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #C3C2C3B2;
+  pointer-events: none;
+}
+
+.continue-upload-photo{
+  margin-top: 16px;
+    padding: 16px 64px;
+    border-radius: 50px;
+    border: none;
+    background: #00b3ff;
+    color: #5fff55;
+    font-size: 1.2rem;
+    font-weight: 600;
+    opacity: 1;
+    cursor: pointer;
+}
+@media (max-width: 900px) {
+  .upload-photo-content {
+    flction: column;
+    gap: 24px;
+    align-items: stretch;
+  }
+  .photo-guidelines, .upload-area-block {
+    max-width: 100%;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .glow-text {
+    padding: 18px 6px 10px 6px;
+    border-radius: 18px;
+  }
+  .header-row h1 {
+    font-size: 1.2rem;
+  }
+  .upload-photo-section {
+    padding: 12px 2px 24px 2px;
+  }
+  .upload-area-block {
+    padding: 14px 4px;
+  }
+  .upload-drop-area {
+    padding: 18px 2px;
+    min-height: 120px;
+  }
+  .guideline-card {
+    width: 70px;
+    font-size: 0.85rem;
+  }
+  .guideline-card img {
+    width: 32px;
+    height: 32px;
+  }
+} 

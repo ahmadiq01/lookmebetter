@@ -32,7 +32,7 @@ const HowItWorks = () => (
         <div className="glow-text">
             <h2>How It Works</h2>
             <p>
-                Generate your professional AI headshot in 3 simple steps – select your package, upload your photo, and have it refined by experts.
+                Generate your professional AI headshot in 3 simple steps – select your<br></br>package, upload your photo, and have it refined by experts.
             </p>
         </div>
     </div>

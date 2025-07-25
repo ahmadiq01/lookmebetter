@@ -1,9 +1,10 @@
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import './Navbar.css';
 import logo from '../../assets/image 4.svg';
 function Navbar() {
+  const navigate = useNavigate();
   return (
-    <nav className="navbar">
+    <div className="navbar">
       <div className="navbar-brand">
         <img src={logo} alt="LookMeBetter Logo" className="navbar-logo" />
       </div>
@@ -17,9 +18,9 @@ function Navbar() {
         <select className="navbar-language">
           <option value="en">🇬🇧</option>
         </select>
-        <button className="navbar-login">Login</button>
+        <button className="navbar-login" onClick={() => navigate('/admin/dashboard')}>Login</button>
       </div>
-    </nav>
+    </div>
   );
 }
 
