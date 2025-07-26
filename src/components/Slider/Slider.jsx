@@ -1,15 +1,15 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import frame1 from '../../assets/Frame 1321314284 1.svg';
-import frame3 from '../../assets/Frame 1321314285.svg';
-import frame2 from '../../assets/Frame 1321314286.svg';
+import frame3 from '../../assets/Slide3.svg';
+import frame2 from '../../assets/Slide2.svg';
 import './Slider.css';
 import Button from '../Button/Button';
 
 const slides = [
   {
     image: frame1,
-    firstTitle: 'Your perfect headShot,',
+    title: 'Your perfect headShot,',
     secondTitle: ' Crafted by Professionals',
     description:
       'Transform your photos into high-quality, professional headshot with the power of AI and expert editing. Delivered to you just in 48 hours.',
@@ -17,15 +17,15 @@ const slides = [
   },
   {
     image: frame2,
-    title: 'AI Processing',
-    description: 'Our AI transforms your photo into something amazing.',
-    buttonText: 'See How It Works',
+    title: 'Explore Our Headshot Styles',
+    description: 'Choose from a variety of headshot styles, including professional, casual, outdoor, and more.',
+    buttonText: 'Explore Packages',
   },
   {
     image: frame3,
-    title: 'Download Result',
-    description: 'Get your enhanced photo instantly.',
-    buttonText: 'Download Now',
+    title: 'Crafted by Professionals',
+    description: 'Your photos are enhanced by expert professionals who combine AI power with human touch to deliver flawless, high-quality headshots, ensuring the best results.',
+    buttonText: 'Generate Now',
   },
 ];
 
@@ -38,14 +38,14 @@ function Slider() {
     if (timeoutRef.current) clearTimeout(timeoutRef.current);
   };
 
-  // useEffect(() => {
-  //   resetTimeout();
-  //   timeoutRef.current = setTimeout(() => {
-  //     setCurrent((prev) => (prev + 1) % slides.length);
-  //   }, 5000);
+  useEffect(() => {
+    resetTimeout();
+    timeoutRef.current = setTimeout(() => {
+      setCurrent((prev) => (prev + 1) % slides.length);
+    }, 5000);
 
-  //   return () => resetTimeout();
-  // }, [current]);
+    return () => resetTimeout();
+  }, [current]);
 
   const handlePrev = () => {
     resetTimeout();
@@ -74,12 +74,12 @@ function Slider() {
               alt={`slide-${idx}`}
               className="slider-image"
             />
-            <div className="slide-overlay">
-              <h2 className="slide-title">
-              <span className="white-text">{slide.firstTitle}</span>
-              <span className="blue-text">{slide.secondTitle}</span>
+            <div className={`slide-overlay${idx === 1 ? ' slide-overlay-right' : ''}`}>
+              <h2 className={`slide-title`}>
+                <span className={`${idx === 1 ? ' slide-title-dark' : 'white-text'}`}>{slide.title}</span>
+                <span className="blue-text">{slide.secondTitle}</span>
               </h2>
-              <p className="slide-description">{slide.description}</p>
+              <p className={`slide-description${idx === 1 ? ' slide-description-dark' : ''}`}>{slide.description}</p>
               <Button
                 onClick={handleButtonClick}
                 label={slide.buttonText}

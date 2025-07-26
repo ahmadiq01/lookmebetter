@@ -1,42 +1,12 @@
 import React from 'react';
 import './Orders.css';
+import AdminLayout from '../../../components/AdminLayout/AdminLayout';
 import avatar from '../../../assets/business 1.svg';
 import logo from '../../../assets/image 4.svg';
 
 function OrderDetail() {
   return (
-    <div className="admin-dashboard-root">
-      <aside className="admin-sidebar">
-        <img src={logo} alt="Logo" className="admin-logo" />
-        <nav className="admin-nav">
-          <a href="/admin/dashboard">Dashboard</a>
-          <a className="active" href="/admin/orders">Orders</a>
-          <a href="#">Editors</a>
-          <div className="admin-nav-group">
-            <a href="#">Campaigns</a>
-            <span className="admin-nav-arrow">&#8250;</span>
-          </div>
-        </nav>
-      </aside>
-      <main className="admin-main">
-        <header className="admin-header">
-          <div className="admin-header-left">
-            <span className="admin-header-title">Orders &gt; Order #A1023</span>
-            <button className="admin-header-menu">
-              <span className="admin-header-menu-icon">&#9776;</span>
-            </button>
-          </div>
-          <div className="admin-header-right">
-            <div className="admin-lang-select">
-              <span role="img" aria-label="flag">🇦🇺</span> English <span className="admin-lang-arrow">▼</span>
-            </div>
-            <button className="admin-header-bell">
-              <span role="img" aria-label="bell">🔔</span>
-            </button>
-            <img src={avatar} alt="Admin" className="admin-header-avatar" />
-            <span className="admin-header-admin">Admin ▼</span>
-          </div>
-        </header>
+    <AdminLayout title="Orders">
         <div className="order-detail-content">
           <div className="order-detail-header-row">
             <h2 className="order-detail-title">Orders #A1023</h2>
@@ -86,8 +56,7 @@ function OrderDetail() {
             </div>
           </div>
         </div>
-      </main>
-    </div>
+      </AdminLayout>
   );
 }
 

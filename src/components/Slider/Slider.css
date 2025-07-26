@@ -145,6 +145,25 @@
 .right-arrow {
   transform: rotate(315deg); /* Right arrow */
 }
+
+.slide-overlay-right {
+  left: auto;
+  right: 40px;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.slide-title-dark {
+  font-size: 61px;
+  color: #222222 !important;
+}
+
+.slide-description-dark {
+  color: #222222 !important;
+}
 /* Medium screens */
 @media (max-width: 1024px) {
   .slider-container {
