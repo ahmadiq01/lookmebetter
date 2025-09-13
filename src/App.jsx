@@ -14,6 +14,9 @@ import Editors from './pages/admin/Editors/Editors';
 import EditorDetail from './pages/admin/Editors/EditorDetail';
 import Compaigns from './pages/admin/Compaigns/Compaigns';
 import CompaignDetail from './pages/admin/Compaigns/CompaignDetail';
+import HowItWorksPage from './pages/HowItWorks/HowItWorks';
+import PricingPage from './pages/Pricing/Pricing';
+import FAQsPage from './pages/FAQs/FAQs';
 
 
 function App() {
@@ -35,6 +38,9 @@ function App() {
         <Route path="/admin/editors/:editorId" element={<EditorDetail />} />
         <Route path="/admin/compaigns" element={<Compaigns />} />
         <Route path="/admin/compaigns/:compaignId" element={<CompaignDetail />} />
+        <Route path="/how-it-works" element={<HowItWorksPage />} />
+        <Route path="/pricing" element={<PricingPage />} />
+        <Route path="/faqs" element={<FAQsPage />} />
       </Routes>
     </Router>
   );
